@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Event | BNCC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <span class="brand">BNCC Event Feedback</span>
+    <div>
+      <a href="index.html" class="active">Form</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </nav>
+
+  <main class="container narrow">
+    <div class="card">
+      <h1>Beri Feedback Event</h1>
+      <p class="subtitle">Bantu kami membuat event BNCC berikutnya lebih baik.</p>
+
+      <div id="alert" class="alert hidden" role="status"></div>
+
+      <form id="feedbackForm" novalidate>
+        <div class="form-group">
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" placeholder="Nama lengkap" maxlength="100" required>
+        </div>
+
+        <div class="form-group">
+          <label for="eventName">Nama Event</label>
+          <input type="text" id="eventName" name="eventName" placeholder="Contoh: Workshop Git & GitHub" maxlength="150" required>
+        </div>
+
+        <div class="form-group">
+          <label for="rating">Rating</label>
+          <select id="rating" name="rating" required>
+            <option value="">-- Pilih rating --</option>
+            <option value="5">5 - Sangat Baik</option>
+            <option value="4">4 - Baik</option>
+            <option value="3">3 - Cukup</option>
+            <option value="2">2 - Kurang</option>
+            <option value="1">1 - Sangat Kurang</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Komentar <span class="optional">(opsional)</span></label>
+          <textarea id="comment" name="comment" placeholder="Ceritakan pengalamanmu..." maxlength="1000"></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-block">Kirim Feedback</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>BNCC Alam Sutera &middot; Quest Rolling Week RnD 38</footer>
+
+  <script src="js/form.js"></script>
+</body>
+</html>

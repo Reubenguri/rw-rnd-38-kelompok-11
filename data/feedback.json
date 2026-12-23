@@ -1,0 +1,26 @@
+[
+  {
+    "id": "seed-2",
+    "name": "Siti Rahmawati",
+    "eventName": "Workshop Git & GitHub",
+    "rating": 4,
+    "comment": "Praktiknya seru, tapi waktunya agak kurang untuk sesi tanya jawab.",
+    "status": "resolved"
+  },
+  {
+    "id": "seed-3",
+    "name": "Kevin Wijaya",
+    "eventName": "BNCC Gathering Alam Sutera",
+    "rating": 3,
+    "comment": "Acaranya asik, tapi mic di ruangan sering putus-putus.",
+    "status": "open"
+  },
+  {
+    "id": "a89bfdc1-9a99-4dbf-84a2-e03cd395b73f",
+    "name": "Benrucap",
+    "eventName": "BNCC CSR",
+    "rating": 3,
+    "comment": "Tolong berikan banyak slot comserv",
+    "status": "open"
+  }
+]

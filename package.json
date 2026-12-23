@@ -1,0 +1,17 @@
+{
+  "name": "bncc-event-feedback",
+  "version": "1.0.0",
+  "description": "BNCC Internal Event Feedback System - Quest Rolling Week RnD 38",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
